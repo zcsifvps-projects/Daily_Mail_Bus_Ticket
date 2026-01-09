@@ -1,0 +1,5 @@
+{
+  "name": "Bus Ticketing",
+  "description": "A lightweight bus-ticketing app for searching and booking bus trips.",
+  "requestFramePermissions": []
+}
